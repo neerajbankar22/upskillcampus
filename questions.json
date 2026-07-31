@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the output of print(type([])) in Python?",
+    "options": ["<class 'list'>", "<class 'array'>", "<class 'tuple'>", "<class 'dict'>"],
+    "answer": "<class 'list'>",
+    "category": "Basics",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which keyword is used to define a function in Python?",
+    "options": ["func", "def", "function", "lambda"],
+    "answer": "def",
+    "category": "Basics",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What data type is the result of 5 / 2 in Python 3?",
+    "options": ["int", "float", "double", "str"],
+    "answer": "float",
+    "category": "Data Types",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which method adds an item to the end of a list?",
+    "options": ["append()", "add()", "insert()", "push()"],
+    "answer": "append()",
+    "category": "Data Structures",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the 'len()' function do?",
+    "options": [
+      "Returns the length of an object",
+      "Rounds a number",
+      "Converts to lowercase",
+      "Returns the largest item"
+    ],
+    "answer": "Returns the length of an object",
+    "category": "Basics",
+    "difficulty": "easy"
+  }
+]
